@@ -25,3 +25,7 @@ docker/**/data/
 .DS_Store
 .idea/
 .vscode/
+
+# Playwright (GATE-12)
+test-results/
+playwright-report/
