@@ -59,6 +59,14 @@ export function formatCount(n) {
   return new Intl.NumberFormat("tr-TR").format(n);
 }
 
+/**
+ * A price from the API, which counts money in minor units (kuruş), as major units
+ * with two decimals: 14000 -> "140,00". Division by 100 is exact for display.
+ */
+export function formatPrice(minor) {
+  return new Intl.NumberFormat("tr-TR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(minor / 100);
+}
+
 export function formatHour(iso) {
   return new Intl.DateTimeFormat("tr-TR", {
     hour: "2-digit",
