@@ -49,7 +49,7 @@ kapıdan geçer.
 ### A. Docker ile
 
 ```bash
-docker/setup.sh --release v1.0.0
+docker/setup.sh --release v1.0.1
 ```
 
 Betik ne yapar:
